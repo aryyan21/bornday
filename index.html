@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 Happy Birthday Celebration 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-image:url('/Pink\ Purple\ Star\ Happy\ Birthday.png') ;">
+    <!-- Animated Background Elements -->
+    <div class="background-animation">
+        <div class="floating-balloons">
+            <div class="balloon balloon-1">🎈</div>
+            <div class="balloon balloon-2">🎈</div>
+            <div class="balloon balloon-3">🎈</div>
+            <div class="balloon balloon-4">🎈</div>
+            <div class="balloon balloon-5">🎈</div>
+        </div>
+        <div class="confetti-container" id="confettiContainer"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎂 Birthday Bash</div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#music" class="nav-link">Music</a></li>
+                <li><a href="#game" class="nav-link">Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-bounce">Happy Birthday Baby!🎉</h1>
+            <p class="hero-subtitle">Let's celebrate this special day together!</p>
+            <div class="birthday-candles">
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                    <div class="wax"></div>
+                </div>
+            </div>
+            <button class="cta-button" id="celebrateBtn">Start the Celebration! 🎊</button>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">📸 Memory Gallery</h2>
+            <div class="gallery-controls">
+                <button class="gallery-btn" id="gridViewBtn">Grid View</button>
+                <button class="gallery-btn" id="slideshowViewBtn">Slideshow</button>
+            </div>
+            
+            <!-- Grid View -->
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-caption="Birthday Party 2024">
+                    <img src="https://i.pinimg.com/736x/59/7d/d5/597dd5b1494cba64a56d21a9af077829.jpg" alt="Birthday celebration">
+                    <div class="gallery-overlay">
+                        <h3>Birthday Party 2025</h3>
+                        <p>An amazing celebration with friends and family</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Cake Time!">
+                    <img src=" https://i.pinimg.com/736x/18/ea/e5/18eae59a440d949e5b173a0dc5c65e08.jpg" alt="Birthday cake">
+                    <div class="gallery-overlay">
+                        <h3>Cake Time!</h3>
+                        <p>The most delicious birthday cake ever</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Friends Forever">
+                    <img src=" https://i.pinimg.com/736x/be/50/52/be5052c532562a637d4af44df96f447c.jpg" alt="Friends celebrating">
+                    <div class="gallery-overlay">
+                        <h3>Friends Forever</h3>
+                        <p>Celebrating with the best people</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Birthday Surprise">
+                    <img src="https://i.pinimg.com/736x/95/26/b3/9526b3b95762cecceaf609dadf40ae6c.jpg" alt="Birthday surprise">
+                    <div class="gallery-overlay">
+                        <h3>Birthday Surprise</h3>
+                        <p>The moment of pure joy and surprise</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Party Decorations">
+                    <img src="https://i.pinimg.com/736x/72/e5/f1/72e5f10304458c5fd9f11fa8fa4667c1.jpg" alt="Party decorations">
+                    <div class="gallery-overlay">
+                        <h3>Party Decorations</h3>
+                        <p>Beautiful decorations for a perfect day</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-caption="Group Photo">
+                    <img src=" https://i.pinimg.com/736x/e8/d1/dc/e8d1dc55fd312f11fbcf2c412012b20a.jpg" alt="Group photo">
+                    <div class="gallery-overlay">
+                        <h3>Group Photo</h3>
+                        <p>Everyone together for this special moment</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slideshow View -->
+            <div class="gallery-slideshow" id="gallerySlideshow" style="display: none;">
+                <div class="slideshow-container">
+                    <div class="slide active">
+                        <img src=" https://i.pinimg.com/736x/ce/cf/3e/cecf3e67bf9f87631fd4549709831390.jpg" alt="Birthday celebration">
+                        <div class="slide-caption">Birthday Party 2024 - An amazing celebration with friends and family</div>
+                    </div>
+                    <div class="slide">
+                        <img src=" https://i.pinimg.com/736x/be/ed/c7/beedc71363385dbfd068e8407918e220.jpg" alt="Birthday cake">
+                        <div class="slide-caption">Cake Time! - The most delicious birthday cake ever</div>
+                    </div>
+                    <div class="slide">
+                        <img src=" https://i.pinimg.com/736x/20/67/dc/2067dcffcdfe85ac2ffbcbe6b992aafc.jpg" alt="Friends celebrating">
+                        <div class="slide-caption">Friends Forever - Celebrating with the best people</div>
+                    </div>
+                </div>
+                <button class="slide-btn prev" id="prevSlideBtn">❮</button>
+                <button class="slide-btn next" id="nextSlideBtn">❯</button>
+                <div class="slide-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section id="music" class="music-section">
+        <div class="container">
+            <h2 class="section-title">🎵 Birthday Playlist</h2>
+            <div class="music-player">
+                <div class="player-display">
+                    <div class="album-art">
+                        <div class="vinyl-record" id="vinylRecord">
+                            <div class="vinyl-center"></div>
+                        </div>
+                    </div>
+                    <div class="track-info">
+                        <h3 id="trackTitle">Happy Birthday Song</h3>
+                        <p id="trackArtist">Birthday Collection</p>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="progressBar">
+                                <div class="progress" id="progress"></div>
+                            </div>
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span>
+                                <span id="duration">2:30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="player-controls">
+                    <button class="control-btn" id="prevTrackBtn">⏮️</button>
+                    <button class="control-btn play-pause-btn" id="playPauseBtn">▶️</button>
+                    <button class="control-btn" id="nextTrackBtn">⏭️</button>
+                </div>
+
+                <div class="volume-control">
+                    <span>🔊</span>
+                    <input type="range" id="volumeSlider" min="0" max="100" value="50">
+                </div>
+
+                <div class="playlist">
+                    <h4>🎶 Playlist</h4>
+                    <div class="playlist-item active" data-track="0">
+                        <span>1. Happy Birthday Song</span>
+                        <span>2:30</span>
+                    </div>
+                    <div class="playlist-item" data-track="1">
+                        <span>2. Celebration Time</span>
+                        <span>3:15</span>
+                    </div>
+                    <div class="playlist-item" data-track="2">
+                        <span>3. Party Anthem</span>
+                        <span>2:45</span>
+                    </div>
+                </div>
+
+                <!-- Audio elements -->
+                <audio id="audioPlayer" preload="metadata">
+                    <source src="" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- Puzzle Game Section -->
+    <section id="game" class="game-section">
+        <div class="container">
+            <h2 class="section-title">🧩 Birthday Puzzle Challenge</h2>
+            <div class="game-controls">
+                <div class="difficulty-selector">
+                    <label>Difficulty:</label>
+                    <select id="difficultySelect">
+                        <option value="easy">Easy (3x3)</option>
+                        <option value="medium">Medium (4x4)</option>
+                        <option value="hard">Hard (5x5)</option>
+                    </select>
+                </div>
+                <div class="game-stats">
+                    <div class="stat">
+                        <span>Time:</span>
+                        <span id="gameTimer">00:00</span>
+                    </div>
+                    <div class="stat">
+                        <span>Moves:</span>
+                        <span id="moveCounter">0</span>
+                    </div>
+                </div>
+                <button class="game-btn" id="newGameBtn">New Game</button>
+                <button class="game-btn" id="showSolutionBtn">Show Solution</button>
+            </div>
+
+            <div class="puzzle-container">
+                <div class="puzzle-board" id="puzzleBoard">
+                    <!-- Puzzle pieces will be generated here -->
+                </div>
+                <div class="solution-preview" id="solutionPreview">
+                    <h4>Solution Preview:</h4>
+                    <img src="" alt="Solution" id="solutionImage">
+                </div>
+            </div>
+
+            <div class="game-completion" id="gameCompletion" style="display: none;">
+                <div class="completion-message">
+                    <h3>🎉 Congratulations! 🎉</h3>
+                    <p>You solved the puzzle!</p>
+                    <p>Time: <span id="finalTime"></span></p>
+                    <p>Moves: <span id="finalMoves"></span></p>
+                    <button class="game-btn" id="playAgainBtn">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Birthday Celebration Website. Made with ❤️ for special moments!</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#music">Music</a>
+                <a href="#game">Game</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
